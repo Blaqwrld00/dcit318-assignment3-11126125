@@ -1,0 +1,8 @@
+101,Alice Smith,84
+102,John Doe,72
+103,Jane Wilson,95
+104,Mike Johnson,68
+105,Sarah Brown,91
+106,Tom Davis,45
+107,Emily White,78
+108,David Lee,88 

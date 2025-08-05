@@ -1,0 +1,16 @@
+=== Student Grade Report ===
+Generated on: 2025-07-31 11:10:43
+
+Alice Smith (ID: 101): Score = 84, Grade = A
+John Doe (ID: 102): Score = 72, Grade = B
+Jane Wilson (ID: 103): Score = 95, Grade = A
+Mike Johnson (ID: 104): Score = 68, Grade = C
+Sarah Brown (ID: 105): Score = 91, Grade = A
+Tom Davis (ID: 106): Score = 45, Grade = F
+Emily White (ID: 107): Score = 78, Grade = B
+David Lee (ID: 108): Score = 88, Grade = A
+
+Total Students: 8
+Average Score: 77.6
+Highest Score: 95
+Lowest Score: 45
